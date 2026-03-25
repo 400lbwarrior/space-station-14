@@ -26,7 +26,7 @@ public sealed partial class TraitorCodePaperComponent : Component
     /// Will not extend past the max number of available codewords.
     /// </summary>
     [DataField]
-    public int CodewordAmount = 1;
+    public int CodewordAmount = 3;
 
     /// <summary>
     /// Whether the codewords should be faked if there is no traitor gamerule set.
